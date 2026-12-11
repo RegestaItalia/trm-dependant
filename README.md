@@ -19,7 +19,7 @@
 | --- | --- |
 | [trm-dependency](https://trmregistry.com/package/trm-dependency) | any 1.x release (`>=1.0.0`, below `2.0.0`) |
 
-`ZTRM_DEPENDANT` will not compile without class `ZCL_TRM_DEPENDENCY`, which comes from `trm-dependency`. The package uses the customer namespace (`Z`), has no customizing and no data, and was built on SAP_BASIS 7.52.
+`ZTRM_DEPENDANT` will not compile without class `ZCL_TRM_DEPENDENCY`, which comes from `trm-dependency`. The package uses the customer namespace (`Z`), has no customizing and no data, and was built on SAP_BASIS 7.00.
 
 ## Before you start
 
